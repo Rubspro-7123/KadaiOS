@@ -34,7 +34,7 @@ BEGIN
 
     -- Ingredients and opening inventory
     FOR i IN 1..array_length(ingredient_names,1) LOOP
-      SELECT id INTO supplier_id FROM suppliers WHERE shop_id=s.id ORDER BY created_at LIMIT 1 OFFSET ((i-1)%4);
+      SELECT id INTO supplier_id FROM suppliers WHERE shop_id=s.id ORDER BY id LIMIT 1 OFFSET ((i-1)%4);
       INSERT INTO ingredients (shop_id,supplier_id,name,unit,current_qty,safety_buffer_days,moq_qty,unit_cost_inr)
       SELECT s.id,supplier_id,ingredient_names[i],ingredient_units[i],
         CASE WHEN i=1 THEN 6.2 WHEN i=2 THEN 18 ELSE 100+i*12 END, 2, CASE WHEN i<3 THEN 5 ELSE 20 END,
