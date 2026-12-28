@@ -1,0 +1,28 @@
+{
+  "name": "Kora Brew Bar",
+  "category": "cafe",
+  "neighborhood": "Alwarpet",
+  "lat": 13.0339,
+  "lng": 80.2528,
+  "is_sandbox": true,
+  "simulated_today": "2026-12-28",
+  "suppliers": [
+    {"name": "Kora Demo Roastery", "lead_time_days": 2, "lat": 13.04, "lng": 80.24},
+    {"name": "Demo Dairy Co", "lead_time_days": 1, "lat": 13.02, "lng": 80.23},
+    {"name": "Demo Bake Supply", "lead_time_days": 1, "lat": 13.05, "lng": 80.25},
+    {"name": "Demo Eco Packs", "lead_time_days": 3, "lat": 13.06, "lng": 80.27}
+  ],
+  "ingredients": [
+    {"name": "Arabica-Robusta Whole Beans", "unit": "kg", "current_qty": 6.2, "moq_qty": 5, "supplier_index": 0, "unit_cost_inr": 850},
+    {"name": "Full Cream Milk", "unit": "L", "current_qty": 18, "moq_qty": 20, "supplier_index": 1, "unit_cost_inr": 72},
+    {"name": "Croissant Dough", "unit": "kg", "current_qty": 8, "moq_qty": 2, "supplier_index": 2, "unit_cost_inr": 320},
+    {"name": "Takeaway Cup", "unit": "unit", "current_qty": 200, "moq_qty": 100, "supplier_index": 3, "unit_cost_inr": 8}
+  ],
+  "employees": [
+    {"name": "Ravi", "role": "Head Barista", "monthly_salary_inr": 22000, "absences": 3, "advance": 2000},
+    {"name": "Priya", "role": "Cashier", "monthly_salary_inr": 16500, "paid_leave": 1},
+    {"name": "Karthik", "role": "Junior Barista", "monthly_salary_inr": 15000, "half_days": 2},
+    {"name": "Meena", "role": "Kitchen Lead", "monthly_salary_inr": 19000, "absences": 1},
+    {"name": "Surya", "role": "Floor Helper", "monthly_salary_inr": 12500, "absences": 4}
+  ]
+}
